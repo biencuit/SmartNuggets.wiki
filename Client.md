@@ -1,7 +1,4 @@
 # Description du client
-
-> **Persona fictif** construit à partir de la description du projet. À remplacer ou à ajuster avec les données d'un vrai client.
-
 ## Profil
 
 **Marc, 52 ans, éleveur amateur à la campagne**
