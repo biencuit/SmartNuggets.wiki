@@ -33,7 +33,7 @@ Le projet avance par étapes. Chaque étape ajoute des fonctions.
 |---|---|
 | **Prototype (MVP)** | La porte s'ouvre quand une poule se présente. Le comptage fonctionne dans les cas simples. L'application affiche le nombre de poules à l'intérieur. |
 | **Version 1** | Détection des prédateurs, notifications avec photo, fermeture automatique le soir, historique des événements. |
-| **Plus tard, si on a le temps** | Reconnaître chaque poule individuellement, faire fuir un renard avec une lumière, etc. |
+| **Plus tard, si on a le temps** | Faire fuir un renard avec une lumière, etc. |
 
 ## Ce que le prototype ne fait pas (encore)
 
