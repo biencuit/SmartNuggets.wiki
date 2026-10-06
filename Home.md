@@ -11,3 +11,4 @@ Ce wiki regroupe ce qu'on décide au fil du projet. Le backlog, lui, est dans le
 - [Matériel](Materiel)
 - [Organisation](Organisation)
 - [Risques](Risques)
+- [Client](Client)
