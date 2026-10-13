@@ -1,3 +1,5 @@
+OLD
+
 - [Accueil](Home)
 - [Le projet](Le-projet)
 - [Architecture](Architecture)
@@ -5,6 +7,8 @@
 - [Organisation](Organisation)
 - [Risques](Risques)
 - [Client](Client)
+
+NEW
 
 0. [Infos de base et Liens](0.-Infos-de-base-et-liens)
 1. [Client](1.-Client)
