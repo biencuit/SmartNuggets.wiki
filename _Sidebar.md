@@ -18,11 +18,11 @@ NEW
 5. [Sprints](5.-Sprints)
 6. [Technologies](6.-Technologies)
 7. [Méthodologie](7.-Méthodologie)
-8. [Architecture / Schémas](8.-Architecture-Schémas)
+8. [Architecture / Schémas](8.-Architecture---Schémas)
 9. [Testing](9.-Testing)
 10. [Sécurité](10.-Sécurité)
-11. [Hébergement - Déploiement](11.-Hébergement---Déploiement)
-12. Devops - CI/CD - Outils
+11. [Hébergement - Déploiement](11.-Hébergement-‐-Déploiement)
+12. [Devops - CI/CD - Outils](12.-Devops-‐-CI-CD-‐-Outils)
 13. GDPR
 14. RSE
 15. A mettre en avant
