@@ -1,14 +1,44 @@
-Bienvenue sur le wiki de SmartNuggets, notre projet d'intégration de Bac 3.
+Bienvenue sur le wiki de **SmartNuggets**, le projet d'intégration du groupe G3 (Bac 3 Technologie de l'informatique, EPHEC, 2026-2027).
 
-On construit une porte de poulailler qui s'ouvre toute seule pour les poules et qui reste fermée face aux prédateurs. Une application permet de savoir combien de poules sont dedans ou dehors.
+![Tableau de bord de l'application](images/app-soir-poule-dehors.png)
 
-Ce wiki regroupe ce qu'on décide au fil du projet. Le backlog, lui, est dans les issues et dans le GitHub Project.
+## Le projet en quelques phrases
 
-## Pages
+Quand on a des poules, il faut ouvrir le poulailler le matin et le fermer le soir. Si on oublie ou si on rentre tard, un renard ou une fouine peut entrer. Les portes automatiques du commerce s'ouvrent à heure fixe ou selon la lumière : elles ne savent pas si toutes les poules sont rentrées et ne font pas la différence entre une poule et un renard.
 
-- [Le projet](Le-projet)
-- [Architecture](Architecture)
-- [Matériel](Materiel)
-- [Organisation](Organisation)
-- [Risques](Risques)
-- [Client](Client)
+SmartNuggets est une porte de poulailler qui **regarde** ce qui se présente devant elle. Un Raspberry Pi avec une caméra reconnaît les poules et leur ouvre, garde la porte fermée devant un prédateur, compte les poules qui entrent et sortent, et prévient l'éleveur sur une application web s'il manque une poule le soir ou si un prédateur rôde.
+
+## Liens rapides
+
+| | |
+|---|---|
+| Application (VPS) | http://15.235.251.11 |
+| Code | https://github.com/biencuit/SmartNuggets |
+| Backlog et sprints | https://github.com/users/biencuit/projects/5 |
+| Lancer le projet sur son PC | [16. Manuel d'installation](16.-Manuel-d'installation) |
+
+## Sommaire
+
+Le wiki suit le squelette demandé par les professeurs (menu à droite).
+
+0. [Infos de base et liens](0.-Infos-de-base-et-liens)
+1. [Client](1.-Client)
+2. [Projet](2.-Projet)
+3. [Backlog](3.-Backlog)
+4. [Intégration](4.-Intégration)
+5. [Sprints](5.-Sprints)
+6. [Technologies](6.-Technologies)
+7. [Méthodologie](7.-Méthodologie)
+8. [Architecture / Schémas](8.-Architecture---Schémas)
+9. [Testing](9.-Testing)
+10. [Sécurité](10.-Sécurité)
+11. [Hébergement - Déploiement](11.-Hébergement-‐-Déploiement)
+12. [Devops - CI/CD - Outils](12.-Devops-‐-CI-CD-‐-Outils)
+13. [GDPR](13.-GDPR)
+14. [RSE](14.-RSE)
+15. [À mettre en avant](15.-A-mettre-en-avant)
+16. [Manuel d'installation](16.-Manuel-d'installation)
+17. [Ressources](17.-Ressources)
+18. [Résumés personnels](18.-Résumés-personnels)
+19. [US personnelles + vidéos](19.-US-personnelles---vidéos)
+20. [Vidéo et screenshots du projet](20.-Vidéos-et-screenshots-du-projet)
