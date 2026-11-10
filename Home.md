@@ -12,7 +12,7 @@ SmartNuggets est une porte de poulailler qui **regarde** ce qui se présente dev
 
 | | |
 |---|---|
-| Application (VPS) | http://15.235.251.11 |
+| Application (VPS) | https://smartnuggets.be |
 | Code | https://github.com/biencuit/SmartNuggets |
 | Backlog et sprints | https://github.com/users/biencuit/projects/5 |
 | Lancer le projet sur son PC | [16. Manuel d'installation](16.-Manuel-d'installation) |
